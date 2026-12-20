@@ -1,0 +1,13 @@
+/.cache/
+/bin/
+*.json
+*.db*
+.env
+.DS_Store
+.env.*
+/youtube-mcp
+/youtube-analytics-mcp
+*.pem
+*.key
+*.csv
+*.jsonl
